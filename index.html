@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover" />
+<title>Beyoncé Aprovaria?</title>
+<style>
+:root{--ink:#f9f9fb;--ink-dim:#c9c9d6;--bg:#0f0b1a;--card:#1b1330;--accent:#d4af37;--accent-2:#6b4cd6;--danger:#ff5876;--ok:#60d394;--halo:rgba(212,175,55,.18);--r-lg:18px;--r-md:14px;--space-3:16px;--shadow:0 10px 30px rgba(0,0,0,.35)}*{box-sizing:border-box}html,body{height:100%}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Inter,Arial;background:radial-gradient(120% 120% at 80% 10%,#281d4f,#0f0b1a 60%);color:var(--ink);overflow:hidden}.app{height:100dvh;width:100vw;display:grid;place-items:center;padding:var(--space-3)}.card{width:min(800px,100%);background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.08);border-radius:var(--r-lg);box-shadow:var(--shadow);overflow:hidden}.top{display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:rgba(0,0,0,.25);border-bottom:1px solid rgba(255,255,255,.08)}.brand{display:flex;gap:10px;align-items:center}.logo{width:28px;height:28px;border-radius:8px;background:radial-gradient(120% 120% at 0% 0%,var(--accent),#b98c00 60%);box-shadow:0 0 0 6px var(--halo)}h1{font-size:16px;margin:0;letter-spacing:.3px}.controls{display:flex;gap:8px}.btn{appearance:none;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06);color:var(--ink);padding:10px 14px;border-radius:999px;cursor:pointer;font-weight:600}.btn:hover{background:rgba(255,255,255,.12)}.btn.primary{border-color:transparent;background:linear-gradient(90deg,var(--accent),#f2d37a);color:#2b1d00}.btn.ghost{background:transparent}main{min-height:480px;display:grid;grid-template-rows:auto 1fr auto}.splash{display:grid;grid-template-rows:1fr auto;place-items:center;padding:28px;gap:16px;text-align:center}.title{font-size:clamp(22px,4vw,34px);margin:8px 16px 0;line-height:1.15}.subtitle{opacity:.85;margin:8px 16px 0}.actions{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:18px 0}.badge{display:inline-flex;align-items:center;gap:8px;font-size:14px;padding:8px 12px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.08)}.stage{display:grid;gap:16px;padding:16px}.progress{height:8px;background:rgba(255,255,255,.08);border-radius:999px;overflow:hidden}.bar{height:100%;width:0;background:linear-gradient(90deg,var(--accent),#f6e299)}.lvl{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:6px 2px;font-size:13px;opacity:.9}.question{padding:16px;background:rgba(0,0,0,.28);border-radius:var(--r-md);border:1px solid rgba(255,255,255,.08)}.q-text{font-size:clamp(18px,3.4vw,22px);line-height:1.25;margin:0}.choices{display:grid;gap:10px;margin-top:12px}.choice{display:flex;gap:10px;align-items:center;border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.05);padding:12px 14px;border-radius:12px;cursor:pointer}.choice:hover{background:rgba(255,255,255,.12)}.choice strong,.choice span{color:#fff}.choice.correct{outline:2px solid var(--ok)}.choice.wrong{outline:2px solid var(--danger)}.sysmsg{min-height:28px;display:flex;align-items:center;gap:10px;padding:8px 12px;border-radius:10px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.08);margin:0 16px 16px}.center{display:grid;place-items:center;padding:20px;text-align:center}.yt-wrap{position:relative;width:100%;max-width:min(720px,100%);margin:16px auto}#yt-player{width:100%;aspect-ratio:16/9;background:#000;border-radius:14px;overflow:hidden;border:1px solid rgba(255,255,255,.08)}.unmute{position:absolute;inset:0;margin:auto;height:56px;width:max(56%,220px);padding:0 20px;border-radius:999px;border:none;font-weight:800;cursor:pointer;backdrop-filter:blur(4px);background:rgba(255,255,255,.85);color:#1a1230;box-shadow:var(--shadow)}a.fallback{display:inline-block;margin-top:8px;color:var(--ink);opacity:.85}.million-theme{background:radial-gradient(120% 120% at 80% 10%,#403100,#0f0b1a 65%),linear-gradient(180deg,rgba(212,175,55,.20),rgba(212,175,55,.05))}.million-theme .question{border-color:rgba(212,175,55,.55);box-shadow:0 0 0 2px rgba(212,175,55,.18) inset}.million-badge{display:inline-flex;align-items:center;gap:8px;padding:6px 10px;border-radius:999px;background:rgba(212,175,55,.18);border:1px solid rgba(212,175,55,.45);font-weight:700;letter-spacing:.3px}.q-media{display:grid;place-items:center;margin:8px 0 6px}.q-media img{max-width:100%;max-height:180px;border-radius:12px;border:1px solid rgba(255,255,255,.12);object-fit:cover}.countdown{position:fixed;inset:0;display:grid;place-items:center;font-size:clamp(56px,14vw,120px);font-weight:900;color:#1a1230;text-shadow:0 6px 30px rgba(0,0,0,.45);z-index:9999;pointer-events:none}.countdown .bubble{width:min(70vmin,380px);height:min(70vmin,380px);border-radius:999px;background:radial-gradient(120% 120% at 0% 0%,#f7e7a3,#d4af37 70%);display:grid;place-items:center;box-shadow:0 20px 60px rgba(0,0,0,.45),inset 0 6px 16px rgba(255,255,255,.35);transform:scale(.8);animation:pop .45s ease forwards}@keyframes pop{to{transform:scale(1)}}.couple{width:min(520px,88%);margin:8px auto 12px}.couple .ph{width:100%;aspect-ratio:1/1;border-radius:14px;border:2px dashed rgba(255,255,255,.28);display:grid;place-items:center;opacity:.85}.hidden{display:none!important}.ok{color:var(--ok)}.err{color:var(--danger)}#confetti{position:fixed;inset:0;width:100vw;height:100dvh;pointer-events:none}.scroll-block{overflow:hidden}
+.couple {
+  width: 100%;
+  max-width: 320px;
+  margin: 8px auto 12px;
+  display: flex;
+  justify-content: center;
+}
+.couple .ph {
+  width: 100%;
+  max-width: 320px;
+  aspect-ratio: 1/1;
+  border-radius: 14px;
+  border: 2px dashed rgba(255,255,255,.28);
+  display: grid;
+  place-items: center;
+  opacity: .85;
+  overflow: hidden;
+  background: #18122b;
+}
+.couple .ph img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 12px;
+  max-width: 320px;
+  max-height: 320px;
+  display: block;
+}
+@media (max-width: 600px) {
+  .center {
+    padding: 10px;
+  }
+  .couple, .couple .ph, .couple .ph img {
+    max-width: 90vw;
+    max-height: 90vw;
+  }
+  .yt-wrap {
+    max-width: 98vw;
+  }
+  #yt-player {
+    border-radius: 10px;
+  }
+  .title {
+    font-size: 22px;
+  }
+  .subtitle {
+    font-size: 16px;
+  }
+}
+</style>
+</head>
+<body>
+<div class="app scroll-block">
+  <div class="card" role="application" aria-label="Beyoncé Aprova? — Show do Milhão do John">
+    <header class="top">
+      <div class="brand"><div class="logo" aria-hidden="true"></div><h1>Beyoncé Aprovaria?</h1></div>
+      <div class="controls">
+        <button id="btnSound" class="btn">🔊 Som: ligado</button>
+        <button id="btnRules" class="btn ghost">📜 Regras</button>
+      </div>
+    </header>
+    <main>
+      <section id="splash" class="splash">
+        <div>
+          <div class="badge">✨ Especial: fã do Beyhive</div>
+          <h2 class="title">Beyoncé aprovaria?</h2>
+          <p class="subtitle">Responda sem ajuda. Errou, volta ao início. Acertou tudo, vem a Pergunta do Milhão. Preparado?</p>
+          <div class="actions">
+            <button id="btnStart" class="btn primary">▶️ Começar</button>
+            <button id="btnHow" class="btn">ℹ️ Como jogar</button>
+          </div>
+          <p class="subtitle" style="opacity:.75">💛</p>
+        </div>
+      </section>
+      <section id="game" class="stage hidden" aria-live="polite">
+        <div style="padding:0 16px">
+          <div class="progress" aria-label="Progresso"><div id="progressBar" class="bar" style="width:0%"></div></div>
+          <div class="lvl"><span id="phaseLabel">Aquecimento</span><span id="levelLabel">Nível 1/100</span></div>
+        </div>
+        <div class="question">
+          <div id="qMedia" class="q-media hidden"></div>
+          <p id="qText" class="q-text">Pergunta aqui</p>
+          <div id="choices" class="choices" role="group" aria-label="Opções"></div>
+        </div>
+        <div id="sysmsg" class="sysmsg" aria-live="assertive">Boa sorte! ✨</div>
+      </section>
+      <section id="win" class="center hidden">
+        <h2 class="title">Beyoncé aprovou. E eu ganhei o mundo. 💛</h2>
+        <p class="subtitle">Caio, você venceu o jogo. Agora precisa pegar seu prêmio. — <strong>John</strong></p>
+        <div class="couple">
+          <div class="ph" id="couple-photo-placeholder">
+            <img src="https://i.postimg.cc/xdjN7L5b/fotinho.jpg" alt="Foto do casal" />
+          </div>
+        </div>
+        <div class="yt-wrap">
+          <div id="yt-player"></div>
+          <button id="unmute-btn" class="unmute hidden">🔊 Ativar som</button>
+          <a id="open-youtube" class="fallback hidden" target="_blank" rel="noopener">Abrir no YouTube</a>
+        </div>
+        <div class="actions">
+          <button id="party-btn" class="btn primary">🎉 Bora comemorar</button>
+          <button id="replay-btn" class="btn">⟲ Reiniciar</button>
+        </div>
+      </section>
+    </main>
+  </div>
+</div>
+<div id="countdown" class="countdown hidden" aria-hidden="true"><div class="bubble" id="countNum">3</div></div>
+<canvas id="confetti" width="0" height="0"></canvas>
+<script src="https://www.youtube.com/iframe_api"></script>
+<script>
+const NAMES = { boy: "Caio", friend: "John" };
+const WIN_VIDEO = { videoId: "UvpZ8S6SBCw", startSeconds: 0 };
+const QUESTIONS = [
+  {phase:1,text:"Beyoncé ficou famosa primeiro em qual grupo?",options:["Fifth Harmony","Destiny’s Child","TLC","Little Mix"],correct:1,joke:"Say my name, Caio!",media:"https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExZnQ5eXR0M3Q5YWxpMzZscHY3aDZ4MTBsdXNxdDF1ejY3OGI0N204cSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/U9t2zlFjfH9wA/giphy.gif"},
+  {phase:1,text:"Como o fandom da Beyoncé é conhecido?",options:["Swifties","Barbz","Beyhive","Navy"],correct:2,media:"https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExYW1yaDNrNXoxMWcxM2l3em1tZ2g0N2hobHc5YjV1ZWdxbHN0YWM4aSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/d1oud1UJkvt9S/giphy.gif"},
+  {phase:1,text:"Qual é a cidade natal da Beyoncé?",options:["Atlanta","Houston","Chicago","Miami"],correct:1,media:"https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExbTAyNmE1dG45aWR3azVpczZ5NXA3dzJjNGRwcnV0c2ppcW8zcW9oOSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/HvAyOr3ye3JTO/giphy.gif"},
+  {phase:2,text:"Qual alter ego a Beyoncé popularizou no álbum ‘I Am…’?",options:["Lady Danger","Sasha Fierce","Queen B","Mrs. Carter"],correct:1,media:"https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExZXdrM2FyOWJyajRvenkwc3lud3hqaHExM3E1bGVhNTlqcXhvMHVmMSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/yvDlcaEhhJo0o/giphy.gif"},
+  {phase:2,text:"O show histórico da Beyoncé no Coachella ficou apelidado de…",options:["Beyfest","Beychella","Beypalooza","Desert Queen"],correct:1,media:"https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExOWR6MDBqNGdlbzhpNGo0NTh5NjY1czB2NXlvOTRrZGRncWx6ZWY2cSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/Vnxu5OOeu7RIs/giphy.gif"},
+  {phase:2,text:"Qual desses trabalhos é um visual album marcante da Bey?",options:["Lemonade","Red","Anti","Teenage Dream"],correct:0,media:"https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExcG0xN2RhYnVsbHB3bXZteHUwejd6NGJ4MzV1eWg5djcya3MydTVzeiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/11wsZr0jbXc15m/giphy.gif"},
+  {phase:3,text:`Beyoncé aprovaria quais dessas pessoas para estar com você?`,options:["Um fã, até hoje, de Restart","Um hater da Beyhive","Quem fala mal de ‘Lemonade’","Eu, claro, o John"],correct:3,joke:"Se até a Queen aprova, quem somos nós pra discordar?",media:"https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExdXllcXgyMmo3Mjk3bHQ2dWR4bnNzdnd4aGNpcjkxNm1idGlld2d1ZCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/VM8dlnjl88bRu/giphy.gif"},
+  {phase:3,text:`Ok. Então qual foi a data em que a gente se conheceu?`,options:["25/05","24/05","23/05","26/05"],correct:0,joke:"Tá afiado na resposta!",media:"https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExd2RrZHN0aXFsMGw3N3JrZXNvdDVlcm51em01c3Z5cnRpOGZlbjRhYyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/3m8S6W0d9VQbkByldn/giphy.gif"},
+  {phase:3,text:`E eu estava com que roupa?`,options:["de short e havaianas","calça e jaqueta pretas e regata verde","jeans, regata branca e jaqueta verde","calça e regata pretas com jaqueta verde"],correct:3,joke:"Nossa, me surpreendeu!",media:"https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExd2FvNzAydjJzbnJvaDJ1anE2bzNtaDRlNm42MnQxbWx5bnp4bnNyeSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/m9VnmNFKtomzu/giphy.gif"},
+
+  {phase:4,text:`${NAMES.boy}... você aceita namorar comigo?`,options:["SIM","NÃO"],correct:0,million:true,media:"https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExbDVocDJnZGNjNWxhOWhkbGsxY2xsMm1ncnAzY294MmU0b2M2cW8zbCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/11qvfQwAc5j1bq/giphy.gif"}
+];
+let idx = 0,
+    muted = false,
+    ytPlayer = null,
+    currentCorrect = 0,
+    inputLocked = false;
+
+const el = (id) => document.getElementById(id);
+const $splash = el('splash'),
+      $game = el('game'),
+      $win = el('win');
+const $qText = el('qText'),
+      $choices = el('choices'),
+      $bar = el('progressBar'),
+      $sys = el('sysmsg');
+
+const AudioCtx = window.AudioContext || window.webkitAudioContext;
+let actx;
+
+function ensureCtx() {
+  if (!actx) actx = new AudioCtx();
+}
+
+function tone(freq = 880, dur = .15, type = 'sine', gain = .04) {
+  if (muted) return;
+  ensureCtx();
+  const o = actx.createOscillator();
+  const g = actx.createGain();
+  o.type = type;
+  o.frequency.value = freq;
+  g.gain.value = gain;
+  o.connect(g).connect(actx.destination);
+  o.start();
+  o.stop(actx.currentTime + dur);
+}
+
+function sfxRight() {
+  tone(1100, 0.12, 'triangle', 0.06);
+  setTimeout(() => tone(1500, 0.12, 'triangle', 0.05), 120);
+}
+
+function sfxWrong() {
+  tone(220, 0.18, 'sawtooth', 0.06);
+  setTimeout(() => tone(160, 0.18, 'sawtooth', 0.06), 160);
+}
+
+function sfxTension() {
+  if (muted) return;
+  ensureCtx();
+  const o = actx.createOscillator();
+  const g = actx.createGain();
+  o.type = 'sine';
+  o.frequency.setValueAtTime(180, actx.currentTime);
+  o.frequency.linearRampToValueAtTime(70, actx.currentTime + 2.3);
+  g.gain.value = .03;
+  o.connect(g).connect(actx.destination);
+  o.start();
+  o.stop(actx.currentTime + 2.35);
+}
+
+function sfxDrumroll(ms = 2400) {
+  if (muted) return;
+  ensureCtx();
+  const start = actx.currentTime,
+        end = start + ms / 1000;
+  const g = actx.createGain();
+  g.gain.value = .0001;
+  g.connect(actx.destination);
+
+  const buffer = actx.createBuffer(1, actx.sampleRate * 2, actx.sampleRate);
+  const data = buffer.getChannelData(0);
+  for (let i = 0; i < data.length; i++) data[i] = Math.random() * 2 - 1;
+  const src = actx.createBufferSource();
+  src.buffer = buffer;
+  src.loop = true;
+  src.connect(g);
+  src.start();
+  g.gain.exponentialRampToValueAtTime(.12, start + 1.6);
+  g.gain.exponentialRampToValueAtTime(.08, end - .25);
+
+  const o = actx.createOscillator();
+  const g2 = actx.createGain();
+  o.type = 'sine';
+  o.frequency.setValueAtTime(120, end - .22);
+  o.frequency.linearRampToValueAtTime(65, end - .02);
+  g2.gain.value = .05;
+  o.connect(g2).connect(actx.destination);
+  o.start(end - .22);
+  o.stop(end);
+
+  setTimeout(() => { try { src.stop(); } catch (e) {} }, ms);
+}
+
+function show(section) {
+  [$splash, $game, $win].forEach(s => s.classList.add('hidden'));
+  section.classList.remove('hidden');
+}
+
+function toSplash() {
+  show($splash);
+}
+
+function startGame() {
+  idx = 0;
+  updateProgress();
+  $sys.textContent = 'Boa sorte! ✨';
+  show($game);
+  renderQuestion();
+}
+
+function win() {
+  show($win);
+  heartsExplosion();
+  setTimeout(() => {
+    confettiBurst();
+    initYouTube();
+  }, 450);
+}
+
+function updateProgress() {
+  const total = QUESTIONS.length;
+  const pct = Math.round(idx / total * 100);
+  $bar.style.width = pct + '%';
+  const level = Math.min(100, Math.max(1, Math.round(((idx + 1) / total) * 100)));
+  const q = QUESTIONS[idx] || {};
+  const phaseMap = { 1: 'Aquecimento', 2: 'Fã de verdade', 3: 'Esquisita', 4: 'Pergunta do Milhão' };
+  el('phaseLabel').textContent = phaseMap[q.phase] || '—';
+  el('levelLabel').textContent = `Nível ${level}/100`;
+}
+
+function renderQuestion() {
+  const q = QUESTIONS[idx];
+  if (!q) {
+    win();
+    return;
+  }
+  $qText.textContent = q.text;
+  $choices.innerHTML = '';
+  inputLocked = false;
+  const mediaBox = el('qMedia');
+  if (q.media) {
+    mediaBox.classList.remove('hidden');
+    mediaBox.innerHTML = `<img src="${q.media}" alt="gif da pergunta" loading="lazy"/>`;
+  } else {
+    mediaBox.classList.add('hidden');
+    mediaBox.innerHTML = '';
+  }
+  const card = document.querySelector('.card');
+  if (q.million) {
+    card.classList.add('million-theme');
+  } else {
+    card.classList.remove('million-theme');
+  }
+  const order = q.options.map((_, i) => i);
+  for (let i = order.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [order[i], order[j]] = [order[j], order[i]];
+  }
+  currentCorrect = order.indexOf(q.correct);
+  order.forEach((origIdx, i) => {
+    const btn = document.createElement('button');
+    btn.className = 'choice';
+    btn.type = 'button';
+    btn.innerHTML = `<strong>${String.fromCharCode(65 + i)})</strong> <span>${q.options[origIdx]}</span>`;
+    btn.addEventListener('click', () => {
+      if (!inputLocked) handleAnswer(i);
+    });
+    $choices.appendChild(btn);
+  });
+  if (q.million) {
+    const cd = el('countdown'),
+          num = el('countNum');
+    inputLocked = true;
+    cd.classList.remove('hidden');
+    sfxTension();
+    let c = 3;
+    num.textContent = c;
+    const tick = () => {
+      if (!muted) {
+        ensureCtx();
+        tone(880, .1, 'sine', .05);
+      }
+      num.textContent = c;
+      num.parentElement.style.animation = 'none';
+      void num.parentElement.offsetWidth;
+      num.parentElement.style.animation = 'pop .45s ease forwards';
+      c--;
+      if (c > 0) {
+        setTimeout(tick, 800);
+      } else {
+        setTimeout(() => {
+          cd.classList.add('hidden');
+          sfxDrumroll(2200);
+          setTimeout(() => {
+            inputLocked = false;
+            $sys.innerHTML = 'Valendo!';
+          }, 2200);
+        }, 820);
+      }
+    };
+    setTimeout(tick, 800);
+    $sys.innerHTML = '<span class="million-badge">🥁 Pergunta do Milhão</span>';
+  } else {
+    $sys.textContent = 'Valendo!';
+  }
+}
+
+function handleAnswer(choiceIdx) {
+  const q = QUESTIONS[idx];
+  const nodes = [...$choices.children];
+  nodes.forEach((n, i) => {
+    n.disabled = true;
+    if (i === currentCorrect) n.classList.add('correct');
+    if (i === choiceIdx && i !== currentCorrect) n.classList.add('wrong');
+  });
+  const ok = choiceIdx === currentCorrect;
+  if (ok) {
+    sfxRight();
+    $sys.innerHTML = `<span class="ok">✨ Arrasou!</span> ${q.joke ?? ''}`;
+    idx++;
+    updateProgress();
+    setTimeout(() => { renderQuestion(); }, 650);
+  } else {
+    sfxWrong();
+    $sys.innerHTML = `<span class="err">🚫 Ops!</span> Beyoncé não aprovaria essa. Voltando ao início…`;
+    setTimeout(() => { toSplash(); }, 900);
+  }
+}
+
+// YouTube player logic
+let ytReady = false;
+window.onYouTubeIframeAPIReady = () => { ytReady = true; };
+
+function initYouTube() {
+  const { videoId, startSeconds } = WIN_VIDEO;
+  const open = el('open-youtube'),
+        unmuteBtn = el('unmute-btn');
+  open.href = `https://www.youtube.com/watch?v=${videoId}`;
+  if (ytReady) {
+    try {
+      ytPlayer = new YT.Player('yt-player', {
+        videoId,
+        playerVars: {
+          autoplay: 1,
+          mute: 1,
+          controls: 0,
+          rel: 0,
+          modestbranding: 1,
+          playsinline: 1,
+          start: startSeconds || 0
+        },
+        events: {
+          onReady: (e) => {
+            unmuteBtn.classList.remove('hidden');
+            e.target.playVideo?.();
+          }
+        }
+      });
+      return;
+    } catch (e) {}
+  }
+  const host = el('yt-player');
+  host.innerHTML = `<iframe title="Beyoncé — Vitória" src="https://www.youtube.com/embed/${videoId}?autoplay=1&mute=1&controls=0&rel=0&modestbranding=1&playsinline=1&start=${startSeconds || 0}" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" style="width:100%;height:100%;aspect-ratio:16/9;border:0;border-radius:14px;"></iframe>`;
+  unmuteBtn.classList.add('hidden');
+  open.classList.add('hidden');
+}
+
+// Confetti and hearts animation
+const cvs = document.getElementById('confetti');
+const ctx = cvs.getContext('2d');
+
+function resizeCvs() {
+  cvs.width = window.innerWidth;
+  cvs.height = Math.max(window.innerHeight, window.visualViewport ? window.visualViewport.height : window.innerHeight);
+}
+window.addEventListener('resize', resizeCvs, { passive: true });
+resizeCvs();
+
+let flakes = [], hearts = [];
+
+function confettiBurst() {
+  const n = 140;
+  flakes = [];
+  for (let i = 0; i < n; i++) {
+    flakes.push({
+      x: Math.random() * cvs.width,
+      y: -20,
+      r: 2 + Math.random() * 4,
+      vx: (Math.random() - .5) * 2,
+      vy: 2 + Math.random() * 3,
+      life: 120 + Math.random() * 60,
+      hue: 40 + Math.random() * 280
+    });
+  }
+  let t = 0;
+  (function anim() {
+    if (t++ > 220) return;
+    ctx.clearRect(0, 0, cvs.width, cvs.height);
+    flakes.forEach(f => {
+      f.x += f.vx;
+      f.y += f.vy;
+      f.vy *= .995;
+      f.vx += .02 * Math.sin(t / 10 + f.y / 40);
+      f.life--;
+      ctx.beginPath();
+      ctx.fillStyle = `hsl(${f.hue} 90% 60%)`;
+      ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+      ctx.fill();
+    });
+    flakes = flakes.filter(f => f.life > 0 && f.y < cvs.height + 10);
+    requestAnimationFrame(anim);
+  })();
+}
+
+function drawHeart(x, y, s, rot) {
+  ctx.save();
+  ctx.translate(x, y);
+  ctx.rotate(rot || 0);
+  ctx.scale(s, s);
+  ctx.beginPath();
+  ctx.moveTo(0, 0);
+  ctx.bezierCurveTo(0, -3, -3, -3, -3, 0);
+  ctx.bezierCurveTo(-3, 3, 0, 5, 0, 7);
+  ctx.bezierCurveTo(0, 5, 3, 3, 3, 0);
+  ctx.bezierCurveTo(3, -3, 0, -3, 0, 0);
+  ctx.closePath();
+  ctx.fill();
+  ctx.restore();
+}
+
+function heartsExplosion() {
+  hearts = [];
+  const colors = ['#ff8fab', '#ffcad4', '#ffd6a5', '#caffbf', '#bdb2ff', '#fdf7c3'];
+  const N = 70;
+  for (let i = 0; i < N; i++) {
+    hearts.push({
+      x: cvs.width / 2,
+      y: cvs.height * .35,
+      vx: (Math.random() - .5) * 6,
+      vy: -(2 + Math.random() * 5),
+      g: .08,
+      s: 3 + Math.random() * 5,
+      life: 120 + Math.random() * 40,
+      rot: Math.random() * Math.PI,
+      color: colors[Math.floor(Math.random() * colors.length)]
+    });
+  }
+  let t = 0;
+  (function anim() {
+    if (t++ > 220) return;
+    ctx.clearRect(0, 0, cvs.width, cvs.height);
+    hearts.forEach(h => {
+      h.vy += h.g;
+      h.x += h.vx;
+      h.y += h.vy;
+      h.life--;
+      ctx.fillStyle = h.color;
+      drawHeart(h.x, h.y, h.s, h.rot += .03);
+    });
+    hearts = hearts.filter(h => h.life > 0 && h.y < cvs.height + 30);
+    requestAnimationFrame(anim);
+  })();
+}
+
+// Event listeners
+document.getElementById('btnStart').addEventListener('click', () => startGame());
+document.getElementById('btnHow').addEventListener('click', () => alert('Sem ajuda. Errou volta ao início. A última é SIM/NÃO. Boa sorte!'));
+document.getElementById('btnSound').addEventListener('click', () => {
+  muted = !muted;
+  if (actx && actx.state === 'suspended') actx.resume();
+  document.getElementById('btnSound').textContent = (muted ? '🔇 Som: mudo' : '🔊 Som: ligado');
+});
+document.getElementById('party-btn').addEventListener('click', () => confettiBurst());
+document.getElementById('replay-btn')?.addEventListener('click', () => toSplash());
+document.getElementById('unmute-btn').addEventListener('click', () => {
+  try {
+    ytPlayer?.unMute();
+    ytPlayer?.setVolume(85);
+    ytPlayer?.playVideo();
+  } catch (e) {}
+  document.getElementById('unmute-btn').classList.add('hidden');
+});
+
+toSplash();
+</script>
+</body>
+</html>
